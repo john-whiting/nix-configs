@@ -37,8 +37,11 @@
     {
       home.packages = [
         pkgs.acli
+        pkgs.openspec
         jira-issue
       ];
+
+      home.sessionVariables.OPENSPEC_TELEMETRY = "0";
 
       programs.claude-code = {
         enable = true;
