@@ -13,6 +13,7 @@
 
       enabledPlugins = {
         "typescript-lsp@claude-plugins-official" = true;
+        "pyright-lsp@claude-plugins-official" = true;
       };
 
       sandbox = {

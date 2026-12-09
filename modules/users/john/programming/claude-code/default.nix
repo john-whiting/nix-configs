@@ -38,6 +38,10 @@
       home.packages = [
         pkgs.acli
         pkgs.openspec
+        # Fallback language servers for the LSP plugins; a project environment (devenv/direnv)
+        # active when claude starts takes precedence on PATH.
+        pkgs.pyright
+        pkgs.typescript-language-server
         jira-issue
       ];
 
