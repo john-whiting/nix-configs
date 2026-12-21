@@ -24,6 +24,7 @@
         cad
         password-manager
         minecraft
+        music-composition
         virtualization
         fonts
         notetaking
@@ -48,7 +49,7 @@
   };
 
   users.john = config.users."john[cli]" // {
-    description = "CLI + GUI — browsers, fonts, CAD, password manager, notetaking, social";
+    description = "CLI + GUI — browsers, fonts, CAD, music composition, password manager, notetaking, social";
 
     home.modules = config.users."john[cli]".home.modules ++ [
       config.home.user-modules.john.gui
