@@ -3,7 +3,8 @@
     services.avahi = {
       enable = true;
       nssmdns4 = true;
-      openFirewall = true;
+      # mDNS is only accepted on trusted networks (see the home zone in networking/firewall.nix).
+      openFirewall = false;
       publish = {
         enable = true;
         addresses = true;
@@ -14,6 +15,6 @@
       };
     };
 
-    networking.firewall.allowedUDPPorts = [ 5353 ];
+    services.firewalld.zones.home.services = [ "mdns" ];
   };
 }
